@@ -7,7 +7,7 @@ This repository contains a Vivado project used to generate FPGA bitstreams for t
 Clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/lblaak/RPFilterStudioFPGA.git
+git clone https://github.com/lblaak/RPLabFPGA.git
 ```
 
 ### 2. Open the Vivado Project
